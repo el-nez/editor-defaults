@@ -1,0 +1,24 @@
+version = 1
+
+[profiles.defaults]
+indent_style = "space"
+indent_size = 2
+end_of_line = "lf"
+charset = "utf-8"
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+[profiles."*.py"]
+indent_size = 4
+
+[profiles."*.go"]
+indent_style = "tab"
+indent_size = 4
+
+[profiles."Makefile"]
+indent_style = "tab"
+indent_size = 4
+trim_trailing_whitespace = false
+
+[profiles."*.md"]
+trim_trailing_whitespace = false
