@@ -33,4 +33,6 @@ esac
 bin/editor-defaults.sh apply --target "$tmp_dir/applied.editorconfig"
 diff -u .editorconfig "$tmp_dir/applied.editorconfig"
 
+tests/list_profiles.sh
+
 echo 'all tests passed'
